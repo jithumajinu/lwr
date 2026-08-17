@@ -2,7 +2,7 @@ export default function Home() {
   return (
     <>
       {/* Hero Section */}
-      <div className="slider_area">
+      <div className="slider_area" id="home">
         <div className="slider_area_inner slider_bg_1 d-flex align-items-center">
           <div className="container">
             <div className="row">
@@ -10,10 +10,11 @@ export default function Home() {
                 <div className="single_slider">
                   <div className="slider_text">
                     <h3>
-                      High Quality Law <br />
-                      Advice and Support
+                      Comprehensive Legal Solutions in Civil & Criminal Matters <br />
+                      Law Advice and Support
                     </h3>
-                    <p>Leading Polish Lawyer in your city</p>
+                    {/* <p>Your Legal Bridge Between  and Kerala — Civil, Criminal & Advisory Services</p> */}
+                    <p>Your Pathway to Justice — Civil and Criminal Solutions</p>
                     <a href="#" className="boxed-btn4">
                       Learn More
                     </a>
@@ -26,7 +27,7 @@ export default function Home() {
       </div>
 
       {/* About Section */}
-      <div className="about_area">
+      <div className="about_area" id="about">
         <div className="opacity_icon d-none d-lg-block">
           <i className="flaticon-balance"></i>
         </div>
@@ -38,18 +39,16 @@ export default function Home() {
                   <img src="/img/about/1.png" alt="" />
                 </div>
                 <h3>
-                  Finest And Strongest Law <br />
-                  Firm Win The World
+                  Trust-Focused <br />
+                  Refined & Global
                 </h3>
                 <p>
-                  There are many variations of passages of Lorem Ipsum <br /> available, but
-                  the majority have suffered alteration in <br /> some form, by injected
-                  humour, or randomised words <br /> which don't look even slightly
-                  believable.
+                  At Jeejan Thankachan Associates, we blend precision with passion — delivering legal solutions that stand up in court and stand out in quality.
+                  With unwavering commitment and strategic excellence, we handle civil, criminal, and advisory matters that shape justice across borders.
                 </p>
-                <div className="signature">
+                {/* <div className="signature">
                   <img src="/img/about/signature.png" alt="" />
-                </div>
+                </div> */}
               </div>
             </div>
             <div className="col-xl-6 col-md-6">
@@ -57,17 +56,14 @@ export default function Home() {
                 <div className="about_thumb">
                   <div className="image_hover">
                     <div className="hover_inner">
-                      <h2>93%</h2>
-                      <span>Success Case</span>
+                      <h2>100%</h2>
+                      <span>Crisp & Direct</span>
                     </div>
                   </div>
                 </div>
-                <h3>About Lawyer Justice</h3>
+                <h3>Clear & Professional</h3>
                 <p>
-                  There are many variations of passages of Lorem Ipsum <br /> available, but
-                  the majority have suffered alteration in <br /> some form, by injected
-                  humour, or randomised words <br /> which don't look even slightly
-                  believable.
+                  With years of experience in civil and criminal law, Jeejan Thankachan is committed to upholding justice with integrity, dedication, and deep legal insight. Every case is handled with personal attention and strategic precision.
                 </p>
                 <div className="total_cases">
                   <div className="single_cases">
@@ -86,7 +82,7 @@ export default function Home() {
       </div>
 
       {/* Practice Area */}
-      <div className="practice_area">
+      <div className="practice_area" id="practice">
         <div className="container-fluid p-0">
           <div className="row">
             <div className="col-xl-12">
@@ -315,7 +311,7 @@ export default function Home() {
       </div>
 
       {/* Appointment */}
-      <div className="appointment_area">
+      <div className="appointment_area" id="contact">
         <div className="container">
           <div className="row align-items-center">
             <div className="col-xl-5 col-md-6 col-lg-6">
@@ -328,10 +324,9 @@ export default function Home() {
                 <div className="opacity_icon d-none d-lg-block">
                   <i className="flaticon-balance"></i>
                 </div>
-                <h3>Make an Appointment</h3>
+                <h3>Book Your Legal Consultation</h3>
                 <p>
-                  Many variations of passages of Lorem Ipsum available, but the majority
-                  have suffered alteration in some.
+                  Get expert advice—fast, confidential, and effective.
                 </p>
                 <form action="#">
                   <div className="row">

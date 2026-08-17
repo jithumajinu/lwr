@@ -1091,7 +1091,8 @@ h3 {
 .slider_area_inner .single_slider .slider_text h3 {
   color: #ffffff;
   font-weight: 400;
-  font-family: "Playfair Display", serif;
+  /* font-family: "Playfair Display", serif; */
+  font-family: "Poppins", sans-serif;
   font-size: 56px;
   line-height: 68px;
   position: relative;
@@ -1102,8 +1103,8 @@ h3 {
 @media (max-width: 767px) {
   /* line 41, C:/Users/SPN Graphics/Desktop/CL September/211 Lawyer/HTML/scss/_slider.scss */
   .slider_area_inner .single_slider .slider_text h3 {
-    font-size: 25px;
-    line-height: 35px;
+    font-size: 20px;
+    line-height: 30px;
   }
 }
 

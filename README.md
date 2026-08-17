@@ -1,3 +1,13 @@
+
+Refer : https://github.com/ixartz/Next-js-Boilerplate/tree/main/src/templates
+
+ npm cache clean --force
+
+ npm cache verify
+
+
+
+
 # Lawyer Website - Next.js TypeScript
 
 This is a lawyer website converted from HTML to Next.js with TypeScript using the app router.
