@@ -154,7 +154,7 @@ export default function Footer() {
         </div>
       </div>
       <a
-        href="https://api.whatsapp.com/send?phone=+919496335110&text=Hello."
+        href="https://api.whatsapp.com/send?phone=+989898998989&text=Hello."
         target="_blank"
         rel="noopener noreferrer"
         className="whatsapp-sticky"
